@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "481436701796",
+    "firebase_url": "https://ifeeldigitalz-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ifeeldigitalz",
+    "storage_bucket": "ifeeldigitalz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481436701796:android:61a01682a25a2768b1bb71",
+        "android_client_info": {
+          "package_name": "btec.nextstep.ifeeldigital"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481436701796-l265q85dvtm0i8t0f44fqgt8t5lo5h0q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWp6hhJsO9-Z1WCx1PCo9-T1EyndfMfd4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481436701796-l265q85dvtm0i8t0f44fqgt8t5lo5h0q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

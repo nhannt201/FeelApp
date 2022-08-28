@@ -1,0 +1,59 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content" >
+	<ListView
+		android:id="@+id/list_items"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_marginTop="54dp"
+		android:layout_gravity="start"
+		android:divider="@null"
+		android:scrollbars="none"
+		android:background="@android:color/transparent"
+		android:cacheColorHint="@android:color/transparent"
+		android:listSelector="@android:color/transparent"
+		android:layout_centerHorizontal="true"/>
+
+	<RelativeLayout android:id="@+id/topfixed"
+		android:layout_marginTop="0dp"
+		android:layout_marginStart="0dp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		>
+
+
+		<RelativeLayout android:id="@+id/toptitle"
+			android:layout_marginTop="0dp"
+			android:layout_marginStart="0dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			>
+
+			<View
+				android:id="@+id/toplkr"
+				android:layout_width="match_parent"
+				android:layout_height="54dp"
+				android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:background="@drawable/toplkr_shape" />
+
+			<TextView
+				android:id="@+id/lbloikhuyen"
+				android:layout_width="match_parent"
+				android:layout_height="54dp"
+				android:layout_gravity="center_horizontal|center"
+				android:layout_marginLeft="0dp"
+				android:layout_marginTop="0dp"
+				android:fontFamily="Roboto"
+				android:gravity="center"
+				android:text="@string/lbloikhuyen_string"
+				android:textColor="@color/lbspeak_color"
+				android:textSize="30sp" />
+
+		</RelativeLayout>
+
+	</RelativeLayout>
+
+</RelativeLayout>
