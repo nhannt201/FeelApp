@@ -1,0 +1,145 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content" >
+
+		<RelativeLayout android:id="@+id/content_container"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" >
+
+
+
+			<RelativeLayout android:id="@+id/page_home_ek1"
+				android:layout_marginTop="0dp"
+				android:gravity="center"
+				android:layout_gravity="center_horizontal|center"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				>
+
+				<View
+					android:id="@+id/_bg__home_ek2"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:background="@drawable/_bg__home_ek2_shape"
+					android:gravity="center_vertical" />
+
+
+				<RelativeLayout
+					android:id="@+id/grpspeak"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginTop="351dp"
+					android:gravity="center">
+
+
+					<ToggleButton
+						android:id="@+id/btnspeak"
+						android:layout_width="238dp"
+						android:layout_height="57dp"
+						android:layout_alignParentTop="true"
+						android:layout_centerHorizontal="true"
+						android:layout_marginTop="26dp"
+						android:background="@drawable/btnspeak_ek1_shape"
+						android:fontFamily="Roboto"
+						android:text="@string/lbspeak_string"
+						android:textSize="28sp"
+						android:textStyle="normal" />
+
+
+				</RelativeLayout>
+
+
+				<RelativeLayout
+					android:id="@+id/grpabout"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginTop="456dp"
+					android:gravity="center">
+
+					<View
+						android:id="@+id/btnabout"
+						android:layout_width="238dp"
+						android:layout_height="57dp"
+						android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:background="@drawable/btnabout_shape" />
+
+					<TextView
+						android:id="@+id/lbabout"
+						android:layout_width="240dp"
+						android:layout_height="57dp"
+						android:layout_gravity="center_horizontal|center"
+						android:layout_marginTop="0dp"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbabout_string"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="28sp"
+						android:textStyle="normal" />
+
+					<ProgressBar
+						android:id="@+id/progressBar1"
+						style="?android:attr/progressBarStyleHorizontal"
+						android:layout_width="240dp"
+						android:layout_height="wrap_content"
+						android:layout_gravity="center_horizontal|center"
+						android:gravity="center"
+						android:visibility="invisible" />
+
+				</RelativeLayout>
+
+				<TextView
+					android:id="@+id/lbhomefeel"
+					android:layout_width="match_parent"
+					android:layout_height="89.5dp"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginLeft="20dp"
+					android:layout_marginTop="254dp"
+					android:layout_marginRight="20dp"
+					android:fontFamily="Roboto Slab"
+					android:gravity="center"
+					android:text="@string/lbhomefeel_string"
+					android:textColor="@color/lbspeak_color"
+					android:textSize="32sp" />
+
+				<TextView
+					android:id="@+id/lbcopyright"
+					android:layout_width="match_parent"
+					android:layout_height="76dp"
+					android:layout_alignParentBottom="true"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginBottom="10dp"
+					android:fontFamily="Roboto"
+					android:gravity="center"
+					android:text="@string/lbcopyright_string"
+					android:textColor="@color/lbspeak_color"
+					android:textSize="16sp" />
+				<RelativeLayout android:id="@+id/imgTOPz"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView
+						android:id="@+id/imgemotion"
+						android:layout_width="250dp"
+						android:layout_height="220dp"
+						android:layout_marginTop="20dp"
+						android:contentDescription="imgemotion"
+						android:src="@drawable/home_feel" />
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+
+		</RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,51 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/_bg__aboutus_ek2_shape.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/_bg__home_ek2_shape.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/bottom_rs_shape.xml" value="0.10625" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/bottomr_shape.xml" value="0.20462962962962963" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/btnabout_shape.xml" value="0.1125" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/btnbad_shape.xml" value="0.2169230769230769" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/btngood_shape.xml" value="0.2169230769230769" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/btnspeak_ek1_shape.xml" value="0.1125" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/lbtoplk_ek10_shape.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/lbtoplk_shape.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/maincontent_shape.xml" value="0.20462962962962963" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/spacelk_ek10_shape.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/titletopr_shape.xml" value="0.10625" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/toplkr_shape.xml" value="0.20462962962962963" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/topr_shape.xml" value="0.10625" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable-nodpi/toptitle_shape.xml" value="0.10625" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable/dobong.xml" value="0.20462962962962963" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable/items_background.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/drawable/items_view_background.xml" value="0.11614583333333334" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout-v26/aboutus.xml" value="0.1213768115942029" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/aboutus.xml" value="0.2" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/home.xml" value="0.22" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/items_list.xml" value="0.22" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/result.xml" value="0.25" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rsBuon.xml" value="0.1213768115942029" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rsHoctap.xml" value="0.1213768115942029" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rsLamdep.xml" value="0.1213768115942029" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rsSuckhoe.xml" value="0.1213768115942029" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rs_buon.xml" value="0.1" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rs_hoctap.xml" value="0.1" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rs_suckhoe.xml" value="0.12" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rs_suggest.xml" value="0.33" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/rs_taichinh.xml" value="0.1" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/screen_intro.xml" value="0.25" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/layout/takesuggestion.xml" value="0.1" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.1125" />
+        <entry key="..\:/APJ/iFeelDigital/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.1125" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="jbr-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

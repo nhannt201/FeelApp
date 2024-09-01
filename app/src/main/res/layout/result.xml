@@ -1,0 +1,292 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="wrap_content"
+	android:background="@color/white"
+	android:layout_height="wrap_content" >
+
+
+	<ScrollView android:id="@+id/takesuggestion"
+		android:layout_width="match_parent"
+		android:background="@color/white"
+		android:layout_height="match_parent">
+
+			<RelativeLayout android:id="@+id/page_result_ek1"
+				android:layout_marginTop="0dp"
+				android:layout_marginStart="0dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content">
+
+				<View
+					android:id="@+id/_bg__result_ek2"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:background="@drawable/_bg__result_ek2_shape" />
+
+
+
+
+
+				<RelativeLayout android:id="@+id/suggestionz"
+					android:layout_marginTop="120dp"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_width="fill_parent"					android:layout_height="wrap_content"
+					>
+
+					<View
+						android:id="@+id/centerrz"
+						android:layout_width="320dp"
+						android:layout_height="200dp"
+						android:layout_marginTop="0dp"
+						android:background="@drawable/centerr_shape" />
+
+					<TextView
+						android:id="@+id/lbemotiontitle"
+						android:layout_width="320dp"
+						android:layout_height="40dp"
+						android:layout_gravity="center_horizontal|center"
+						android:layout_marginTop="0dp"
+						android:background="@drawable/toptitle_shape"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:textStyle="bold"
+						android:text="@string/lbDuDoanEM"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="20sp" />
+
+					<TextView
+						android:id="@+id/lbemotion"
+						android:layout_width="320dp"
+						android:layout_height="wrap_content"
+						android:layout_gravity="center_horizontal|center"
+						android:layout_marginTop="160dp"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbemotion_string"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="22sp" />
+
+				</RelativeLayout>
+
+				<RelativeLayout android:id="@+id/suggestion"
+					android:layout_marginTop="330dp"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_width="fill_parent"					android:layout_height="wrap_content"
+					>
+
+					<TextView
+						android:id="@+id/lbbottom"
+						android:background="@drawable/bottomr_shape"
+						android:layout_width="320dp"
+						android:layout_height="40dp"
+						android:layout_gravity="center_horizontal|center"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbbottom_string"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="20sp"
+						 />
+
+				</RelativeLayout>
+
+
+				<ImageView
+					android:id="@+id/imgemotion_ek1"
+					android:layout_width="wrap_content"
+					android:layout_height="120dp"
+					android:layout_alignParentLeft="true"
+					android:layout_alignParentTop="true"
+					android:layout_alignParentRight="true"
+					android:layout_marginTop="170dp"
+					android:contentDescription="@string/lbabout_ek1_string"
+					android:src="@drawable/buon" />
+
+				<RelativeLayout android:id="@+id/tichcucrs"
+					android:layout_marginTop="330dp"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:visibility="invisible"
+					>
+					<View
+						android:id="@+id/tichcucrsr"
+						android:layout_width="320dp"
+						android:layout_height="100dp"
+						android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:background="@drawable/centerr_shape" />
+
+					<TextView
+						android:id="@+id/lbtichcucrs"
+						android:layout_width="290dp"
+						android:layout_height="100dp"
+						android:layout_gravity="center_horizontal|center"
+						android:layout_marginLeft="15dp"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbTichCc"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="20sp" />
+				</RelativeLayout>
+
+				<RelativeLayout android:id="@+id/tieucucrs"
+					android:layout_marginTop="380dp"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:visibility="invisible"
+					>
+					<View
+						android:id="@+id/tieucucrsr"
+						android:layout_width="320dp"
+						android:layout_height="100dp"
+						android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:background="@drawable/centerr_shape" />
+
+					<TextView
+						android:id="@+id/lbtieucucrs"
+						android:layout_width="290dp"
+						android:layout_height="100dp"
+						android:layout_gravity="center_horizontal|center"
+						android:layout_marginLeft="15dp"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbTichCc"
+						android:textColor="@color/lbspeak_color"
+						android:textSize="20sp" />
+				</RelativeLayout>
+
+				<RelativeLayout
+					android:id="@+id/result_ek3"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginTop="70dp"
+					android:gravity="center">
+
+
+					<TextView
+						android:id="@+id/lbresult"
+						android:layout_width="320dp"
+						android:layout_height="40dp"
+						android:layout_gravity="center_horizontal|center"
+						android:background="@drawable/topr_shape"
+						android:fontFamily="Roboto"
+						android:gravity="center"
+						android:text="@string/lbresult_string"
+						android:textColor="@color/lbspeak_color"
+						android:textStyle="bold"
+						android:textSize="20sp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+	</ScrollView>
+	<RelativeLayout android:id="@+id/titletop"
+		android:layout_marginTop="0dp"
+		android:layout_marginStart="0dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		>
+
+		<View android:id="@+id/titletopr"
+			android:background="@drawable/titletopr_shape"
+			android:layout_marginStart="0dp"
+			android:layout_marginTop="0dp"
+			android:layout_width="match_parent"
+			android:layout_height="51dp" />
+
+		<TextView
+			android:id="@+id/lbtitlers"
+			android:layout_width="match_parent"
+			android:layout_height="51dp"
+			android:layout_gravity="center_horizontal|center"
+			android:fontFamily="Roboto"
+			android:gravity="center"
+			android:textStyle="bold"
+			android:text="@string/lbtitlers_string"
+			android:textColor="@color/lbspeak_color"
+			android:textSize="25sp" />
+
+	</RelativeLayout>
+	<RelativeLayout android:id="@+id/bottomRP"
+		android:layout_marginTop="0dp"
+		android:layout_gravity="center_horizontal|center"
+		android:gravity="center"
+		android:layout_width="fill_parent"
+		android:layout_height="100dp"
+		android:paddingBottom="10dp"
+		android:layout_alignParentBottom="true"
+		>
+	<RelativeLayout android:id="@+id/bottomRPO"
+		android:background="@drawable/bottom_rs_shape"
+		android:layout_marginTop="0dp"
+		android:layout_width="300dp"
+		android:layout_height="80dp"
+		android:layout_alignParentBottom="true"
+		>
+
+
+		<TextView
+			android:id="@+id/lbbottomrp"
+			android:layout_width="match_parent"
+			android:layout_height="25dp"
+			android:layout_gravity="center_horizontal|center"
+			android:fontFamily="Roboto"
+			android:gravity="center"
+			android:background="@drawable/titletopr_shape"
+			android:textStyle="bold"
+			android:text="@string/lbrpit"
+			android:textColor="@color/lbspeak_color"
+			android:textSize="15sp" />
+
+		<RelativeLayout
+			android:id="@+id/grpbttom"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="15dp"
+			android:gravity="center">
+
+
+			<TextView
+				android:id="@+id/lbGoodRP"
+				android:layout_width="80dp"
+				android:layout_height="30dp"
+				android:layout_gravity="center_horizontal|center"
+				android:layout_marginStart="12dp"
+				android:layout_marginTop="22dp"
+				android:background="@drawable/btngood_shape"
+				android:fontFamily="Roboto"
+				android:gravity="center"
+				android:text="@string/lbGood"
+				android:textColor="@color/lbspeak_color"
+				android:textSize="15sp"
+				android:textStyle="bold" />
+
+			<TextView
+				android:id="@+id/lbBadRP"
+				android:layout_width="70dp"
+				android:layout_height="30dp"
+				android:layout_gravity="center_horizontal|center"
+				android:layout_marginStart="120dp"
+				android:layout_marginTop="22dp"
+				android:background="@drawable/btnbad_shape"
+				android:fontFamily="Roboto"
+				android:gravity="center"
+				android:text="@string/lbBad"
+				android:textColor="@color/lbspeak_color"
+				android:textSize="15sp"
+				android:textStyle="bold" />
+
+
+		</RelativeLayout>
+		</RelativeLayout>
+	</RelativeLayout>
+</RelativeLayout>
